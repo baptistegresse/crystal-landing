@@ -1,18 +1,18 @@
 const AUDIENCES = [
   {
     tag: "VIBE CODERS",
-    title: "Skip the expensive part",
-    body: "Keep shipping fast with AI — just don't pay 200k tokens to re-plan an integration the world already figured out.",
+    title: "Saute la partie chère",
+    body: "Continue à ship vite avec l'IA — arrête juste de payer 200k tokens pour re-planifier une intégration que le monde a déjà résolue.",
   },
   {
-    tag: "TEAMS",
-    title: "Stop re-planning across the org",
-    body: "One crystallized plan per API, reused by every dev and every agent. Capitalize on integration work instead of repeating it.",
+    tag: "ÉQUIPES",
+    title: "Stop au re-planning dans toute la boîte",
+    body: "Un cristal par API, réutilisé par chaque dev et chaque agent. Capitalisez sur le travail d'intégration au lieu de le répéter.",
   },
   {
-    tag: "API PROVIDERS",
-    title: "Ship an official plan",
-    body: "Publish a crystallized plan for your API so agents integrate you correctly, the first time — straight from the source.",
+    tag: "FOURNISSEURS D'API",
+    title: "Publiez un cristal officiel",
+    body: "Publiez un cristal officiel pour votre API : les agents vous intègrent correctement, du premier coup — directement à la source.",
   },
 ];
 
@@ -20,9 +20,9 @@ export default function WhoItsFor() {
   return (
     <section id="why" className="mx-auto max-w-6xl px-6 py-20">
       <div className="max-w-2xl">
-        <p className="eyebrow">Who it&apos;s for</p>
+        <p className="eyebrow">Pour qui</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-          Anyone who plans the same integration twice.
+          Pour quiconque planifie deux fois la même intégration.
         </h2>
       </div>
 

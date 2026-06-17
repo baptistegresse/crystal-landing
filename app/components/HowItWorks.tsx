@@ -1,27 +1,27 @@
 const STEPS = [
   {
     n: "01",
-    title: "Ask Claude to integrate an API",
-    body: "Work like always — “add these 3 Soundcharts endpoints in Django REST.” The Crystal skill activates on its own.",
-    tag: "REQUEST",
+    title: "Demande à Claude d'intégrer une API",
+    body: "Bosse comme d'hab — « ajoute ces 3 endpoints Soundcharts en Django REST ». Le skill Crystal s'active tout seul.",
+    tag: "DEMANDE",
   },
   {
     n: "02",
-    title: "Crystal searches the registry",
-    body: "Over MCP, the skill looks up the building blocks: an API crystal (the API's real shape) and a stack adapter (your framework's idioms).",
-    tag: "SEARCH",
+    title: "Crystal cherche dans le registre",
+    body: "Via MCP, le skill récupère les briques : un cristal d'API (la vraie forme de l'API) et un adaptateur de stack (les idiomes de ton framework).",
+    tag: "RECHERCHE",
   },
   {
     n: "03",
-    title: "Compose, then adapt to your repo",
-    body: "It composes API crystal × stack adapter with your intent and your actual codebase — a ready pre-plan, for ~0 tokens.",
-    tag: "COMPOSE",
+    title: "Compose, puis adapte à ton repo",
+    body: "Il compose cristal d'API × adaptateur de stack avec ton intention et ton code réel — un pré-plan prêt, pour ~0 token.",
+    tag: "COMPOSITION",
   },
   {
     n: "04",
-    title: "Miss? Generate, then crystallize",
-    body: "Missing a crystal? Claude generates it to spec, and offers to PR it back — verified and pinned to the API version.",
-    tag: "CRYSTALLIZE",
+    title: "Pas de cristal ? Génère, puis crystallise",
+    body: "Il manque un cristal ? Claude le génère aux standards et propose de le pusher en PR — vérifié et épinglé à la version de l'API.",
+    tag: "CRYSTALLISER",
   },
 ];
 
@@ -29,9 +29,9 @@ export default function HowItWorks() {
   return (
     <section id="how" className="mx-auto max-w-6xl px-6 py-20">
       <div className="max-w-2xl">
-        <p className="eyebrow">How it works</p>
+        <p className="eyebrow">Comment ça marche</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-          A cache for agent reasoning — in four steps.
+          Un cache pour le raisonnement des agents — en quatre étapes.
         </h2>
       </div>
 

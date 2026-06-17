@@ -1,21 +1,21 @@
 const STATS = [
   {
     from: "~200k",
-    fromLabel: "tokens to plan cold",
+    fromLabel: "tokens pour planifier à froid",
     to: "0",
-    toLabel: "tokens on a cache hit",
+    toLabel: "token sur un cache hit",
   },
   {
     from: "1×",
-    fromLabel: "you crystallize a plan",
+    fromLabel: "tu crystallises un cristal",
     to: "∞",
-    toLabel: "reuses, for everyone",
+    toLabel: "réutilisations, pour tous",
   },
   {
     from: "minutes",
-    fromLabel: "of planning per agent",
-    to: "seconds",
-    toLabel: "to fetch a ready plan",
+    fromLabel: "de planif par agent",
+    to: "secondes",
+    toLabel: "pour récupérer un cristal",
   },
 ];
 
@@ -23,10 +23,11 @@ export default function Economics() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-20">
       <div className="max-w-2xl">
-        <p className="eyebrow">The math</p>
+        <p className="eyebrow">Le calcul</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-          Pay the planning cost once.
-          <br className="hidden sm:block" /> Everyone after gets it free.
+          Paie la planification une fois.
+          <br className="hidden sm:block" /> Tous les suivants l&apos;ont
+          gratuite.
         </h2>
       </div>
 
@@ -56,8 +57,8 @@ export default function Economics() {
       </div>
 
       <p className="mono mt-6 text-center text-sm text-ink-faint">
-        the only token cost is the first crystallization — amortized across every
-        reuse after it.
+        le seul coût en tokens, c&apos;est la première crystallisation —
+        amortie sur toutes les réutilisations suivantes.
       </p>
     </section>
   );

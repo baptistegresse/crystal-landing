@@ -1,18 +1,18 @@
 const PAINS = [
   {
-    code: "WASTE · REDUNDANT",
-    title: "Everyone re-derives the same plan",
-    body: "“Integrate Stripe in FastAPI” gets planned from scratch thousands of times a day. Same API, same stack, same reasoning — over and over.",
+    code: "GASPILLAGE · REDONDANT",
+    title: "Tout le monde re-dérive le même plan",
+    body: "« Intégrer Stripe en FastAPI » est planifié de zéro des milliers de fois par jour. Même API, même stack, même raisonnement — encore et encore.",
   },
   {
-    code: "WASTE · TOKENS",
-    title: "~200k tokens, then gone",
-    body: "A solid integration plan costs a fortune in exploration and reasoning — and it evaporates the moment the session ends.",
+    code: "GASPILLAGE · TOKENS",
+    title: "~200k tokens, puis envolés",
+    body: "Un bon plan d'intégration coûte une fortune en exploration et raisonnement — et il s'évapore dès que la session se termine.",
   },
   {
-    code: "WASTE · SILOED",
-    title: "Your best plan helps no one",
-    body: "The hard-won plan you just made dies in your context window. The next dev — and the next agent — starts from zero.",
+    code: "GASPILLAGE · CLOISONNÉ",
+    title: "Ton meilleur plan ne sert à personne",
+    body: "Le plan que tu viens de durement bâtir meurt dans ta fenêtre de contexte. Le dev suivant — et l'agent suivant — repart de zéro.",
   },
 ];
 
@@ -20,14 +20,14 @@ export default function Problem() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-20">
       <div className="max-w-2xl">
-        <p className="eyebrow">The problem</p>
+        <p className="eyebrow">Le problème</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-          Agents keep paying full price to think the same thought.
+          Les agents repaient plein tarif pour la même réflexion.
         </h2>
         <p className="mt-4 text-lg text-ink-muted">
-          Planning an API integration is expensive reasoning — and it&apos;s
-          almost never reused. The compute is ephemeral, redundant, and trapped
-          in one session.
+          Planifier une intégration d&apos;API, c&apos;est du raisonnement
+          coûteux — et quasi jamais réutilisé. Du compute éphémère, redondant,
+          prisonnier d&apos;une seule session.
         </p>
       </div>
 

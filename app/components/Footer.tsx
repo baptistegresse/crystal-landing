@@ -8,11 +8,11 @@ export default function Footer() {
           <Logo className="h-6 w-6 text-accent" />
           <span className="font-semibold">Crystal</span>
           <span className="mono text-xs text-ink-faint">
-            — crystallize once, reuse forever
+            — crystallise une fois, réutilise pour toujours
           </span>
         </div>
         <p className="mono text-xs text-ink-faint">
-          Built for the hackathon · {new Date().getFullYear()}
+          Conçu pour le hackathon · {new Date().getFullYear()}
         </p>
       </div>
     </footer>

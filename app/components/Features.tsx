@@ -1,27 +1,27 @@
 const FEATURES = [
   {
-    title: "Composable, not monolithic",
-    body: "API crystals × stack adapters recombine into any integration. One crystal serves dozens of plans — reuse compounds combinatorially.",
+    title: "Composable, pas monolithique",
+    body: "Cristaux d'API × adaptateurs de stack se recombinent en n'importe quelle intégration. Un cristal sert des dizaines de plans — la réutilisation se cumule de façon combinatoire.",
   },
   {
-    title: "Verified & living",
-    body: "Each crystal ships with tests and an API version. CI re-validates against the live API, so a stale crystal gets flagged — not trusted blindly.",
+    title: "Vérifié & vivant",
+    body: "Chaque cristal embarque des tests et une version d'API. Un CI revalide contre l'API live, donc un cristal périmé est signalé — jamais cru aveuglément.",
   },
   {
-    title: "Hardens with use",
-    body: "Every reuse and fix flows back. Crystals get more reliable the more they're used — the asset strengthens instead of being consumed.",
+    title: "Se renforce à l'usage",
+    body: "Chaque réutilisation et correctif remonte. Les cristaux deviennent plus fiables à mesure qu'on les utilise — l'actif se renforce au lieu d'être consommé.",
   },
   {
-    title: "Adapts to your repo",
-    body: "Generic crystals get shaped to your actual codebase and conventions — the right altitude, never generic mush.",
+    title: "S'adapte à ton repo",
+    body: "Les cristaux génériques sont façonnés à ton code et tes conventions — la bonne altitude, jamais de bouillie générique.",
   },
   {
-    title: "Open-source registry",
-    body: "Crystals live on GitHub, versioned, contributed by PR. A public good that compounds with every integration.",
+    title: "Registre open-source",
+    body: "Les cristaux vivent sur GitHub, versionnés, contribués par PR. Un bien commun qui se cumule à chaque intégration.",
   },
   {
-    title: "No new workflow",
-    body: "It's a plugin. The skill activates inside Claude Code's plan mode automatically — nothing new to learn or run.",
+    title: "Aucun nouveau workflow",
+    body: "C'est un plugin. Le skill s'active dans le plan mode de Claude Code automatiquement — rien de neuf à apprendre ou lancer.",
   },
 ];
 
@@ -29,9 +29,9 @@ export default function Features() {
   return (
     <section id="features" className="mx-auto max-w-6xl px-6 py-20">
       <div className="max-w-2xl">
-        <p className="eyebrow">Features</p>
+        <p className="eyebrow">Fonctionnalités</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-          Memoization, for the work agents repeat most.
+          De la memoization, pour ce que les agents répètent le plus.
         </h2>
       </div>
 

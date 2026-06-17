@@ -10,13 +10,14 @@ export default function CTA() {
               "radial-gradient(600px 280px at 50% 0%, color-mix(in srgb, var(--color-accent) 18%, transparent), transparent 70%)",
           }}
         />
-        <p className="eyebrow">Early access</p>
+        <p className="eyebrow">Accès anticipé</p>
         <h2 className="mx-auto mt-4 max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl">
-          Crystallize once. Reuse forever.
+          Crystallise une fois. Réutilise pour toujours.
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-lg text-ink-muted">
-          Crystal is in active development. Drop your email to get the plugin
-          early and stop burning tokens on plans that already exist.
+          Crystal est en développement actif. Laisse ton email pour avoir le
+          plugin en avant-première et arrêter de cramer des tokens sur des plans
+          qui existent déjà.
         </p>
 
         <form
@@ -28,16 +29,17 @@ export default function CTA() {
             type="email"
             name="email"
             required
-            placeholder="you@dev.io"
+            placeholder="toi@dev.io"
             className="mono w-full rounded-lg border border-line bg-bg/60 px-4 py-3 text-sm text-ink outline-none transition-colors placeholder:text-ink-faint focus:border-accent"
           />
           <button type="submit" className="btn btn-primary justify-center">
-            Get early access
+            Accès anticipé
           </button>
         </form>
 
         <p className="mono mt-5 text-xs text-ink-faint">
-          /plugin install crystal &nbsp;·&nbsp; no spam, just the launch ping
+          /plugin install crystal &nbsp;·&nbsp; pas de spam, juste le signal de
+          lancement
         </p>
       </div>
     </section>

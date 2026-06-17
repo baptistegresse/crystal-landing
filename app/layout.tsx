@@ -13,21 +13,21 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Crystal — Stop re-planning the same integration",
+  title: "Crystal — Arrête de re-planifier la même intégration",
   description:
-    "Crystal is a Claude Code plugin (skill + MCP) with a registry of crystallized integration plans. Before it burns 200k tokens planning, Claude finds a generic plan and adapts it to your exact stack.",
+    "Crystal est un plugin Claude Code (skill + MCP) avec un registre de cristaux d'intégration composables. Au lieu de cramer 200k tokens à planifier, Claude compose des cristaux vérifiés et les adapte à ta stack exacte.",
   keywords: [
-    "Claude Code plugin",
+    "plugin Claude Code",
     "MCP",
-    "integration plans",
-    "token crystallization",
-    "developer tools",
-    "API integration",
+    "plans d'intégration",
+    "crystallisation de tokens",
+    "outils développeur",
+    "intégration d'API",
   ],
   openGraph: {
-    title: "Crystal — Stop re-planning the same integration",
+    title: "Crystal — Arrête de re-planifier la même intégration",
     description:
-      "A Claude Code plugin with an open registry of crystallized integration plans. Crystallize once, reuse forever.",
+      "Un plugin Claude Code avec un registre ouvert de cristaux d'intégration. Crystallise une fois, réutilise pour toujours.",
     type: "website",
   },
 };
@@ -39,7 +39,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="fr"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">

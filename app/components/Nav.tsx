@@ -1,9 +1,9 @@
 import { Logo } from "./Logo";
 
 const LINKS = [
-  { href: "#how", label: "How it works" },
-  { href: "#protocol", label: "Protocol" },
-  { href: "#registry", label: "Registry" },
+  { href: "#how", label: "Comment ça marche" },
+  { href: "#protocol", label: "Protocole" },
+  { href: "#registry", label: "Registre" },
 ];
 
 export default function Nav() {
@@ -31,7 +31,7 @@ export default function Nav() {
         </div>
 
         <a href="#cta" className="btn btn-primary text-sm">
-          Get early access
+          Accès anticipé
         </a>
       </nav>
     </header>

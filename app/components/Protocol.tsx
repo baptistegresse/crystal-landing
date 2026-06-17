@@ -1,45 +1,46 @@
 const PIECES = [
   {
-    tag: "THE SKILL",
-    title: "Runs inside Claude Code",
-    body: "A plugin skill that knows the protocol. It activates on integration work — no new tool, no context switch.",
+    tag: "LE SKILL",
+    title: "Tourne dans Claude Code",
+    body: "Un skill qui connaît le protocole. Il s'active sur le travail d'intégration — aucun nouvel outil, aucun changement de contexte.",
   },
   {
-    tag: "THE MCP",
-    title: "Talks to the registry",
-    body: "The Crystal MCP server exposes three calls: search crystals, fetch them, submit new ones. That's the whole surface.",
+    tag: "LE MCP",
+    title: "Parle au registre",
+    body: "Le serveur MCP Crystal expose trois appels : chercher des cristaux, les récupérer, en soumettre. Toute la surface tient là.",
   },
   {
-    tag: "THE CRYSTALS",
-    title: "Composable, verified atoms",
-    body: "Not monolithic plans — API crystals and stack adapters that recombine. Each carries tests and an API version, on open GitHub.",
+    tag: "LES CRISTAUX",
+    title: "Des atomes composables et vérifiés",
+    body: "Pas des plans monolithiques — des cristaux d'API et des adaptateurs de stack qui se recombinent. Chacun porte des tests et une version d'API, sur GitHub ouvert.",
   },
 ];
 
 const VERBS = [
-  { verb: "SEARCH", body: "match API × stack atoms" },
-  { verb: "COMPOSE", body: "API crystal × stack adapter" },
-  { verb: "ADAPT", body: "shape it to your repo" },
-  { verb: "CONTRIBUTE", body: "PR new crystals back" },
+  { verb: "RECHERCHER", body: "matche les atomes API × stack" },
+  { verb: "COMPOSER", body: "cristal d'API × adaptateur de stack" },
+  { verb: "ADAPTER", body: "le façonne à ton repo" },
+  { verb: "CONTRIBUER", body: "PR de nouveaux cristaux" },
 ];
 
 export default function Protocol() {
   return (
     <section id="protocol" className="mx-auto max-w-6xl px-6 py-20">
       <div className="max-w-2xl">
-        <p className="eyebrow">The protocol</p>
+        <p className="eyebrow">Le protocole</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-          One plugin. One protocol. Four moves.
+          Un plugin. Un protocole. Quatre gestes.
         </h2>
         <p className="mt-4 text-lg text-ink-muted">
-          Crystal is a Claude&nbsp;Code plugin — a skill plus an MCP server — that
-          implements the{" "}
-          <span className="text-ink">Crystallization Protocol</span>: a contract
-          for finding, composing, and sharing reusable integration crystals.
+          Crystal est un plugin Claude&nbsp;Code — un skill plus un serveur MCP —
+          qui implémente le{" "}
+          <span className="text-ink">Crystallization Protocol</span> : un contrat
+          pour trouver, composer et partager des cristaux d&apos;intégration
+          réutilisables.
         </p>
       </div>
 
-      {/* the three pieces */}
+      {/* les trois pièces */}
       <div className="mt-12 grid gap-4 md:grid-cols-3">
         {PIECES.map((piece) => (
           <div key={piece.tag} className="node node-ticks card-hover p-6">
@@ -54,7 +55,7 @@ export default function Protocol() {
         ))}
       </div>
 
-      {/* the four verbs */}
+      {/* les quatre verbes */}
       <div className="mt-4 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
         {VERBS.map((v, i) => (
           <div key={v.verb} className="flex items-center gap-3 bg-bg-2/60 p-5">

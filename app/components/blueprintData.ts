@@ -1,4 +1,4 @@
-/** Shared content for the composition flow (desktop SVG + mobile fallback). */
+/** Contenu partagé du flux de composition (SVG desktop + fallback mobile). */
 
 export const REQUEST = {
   provider: "Soundcharts",
@@ -7,12 +7,12 @@ export const REQUEST = {
 
 export const API_CRYSTAL = {
   name: "soundcharts@2.3",
-  detail: "auth · pagination · gotchas",
+  detail: "auth · pagination · pièges",
 };
 
 export const STACK_ADAPTER = {
   name: "django-drf",
-  detail: "idioms · conventions · tests",
+  detail: "idiomes · conventions · tests",
 };
 
 export type CrystalEntry = {
@@ -29,7 +29,7 @@ export const CRYSTAL_SAMPLES: CrystalEntry[] = [
   { key: "openai@v1", kind: "api", hits: "6.0k" },
 ];
 
-export const CRYSTAL_COUNT = "1,240 crystals";
+export const CRYSTAL_COUNT = "1 240 cristaux";
 
 export const FLYWHEEL_NOTE =
-  "verified · versioned · hardens with use — the registry compounds";
+  "vérifié · versionné · se renforce à l'usage — le registre se cumule";

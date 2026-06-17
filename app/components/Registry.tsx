@@ -9,35 +9,35 @@ const CRYSTALS = [
 ];
 
 const CONTRIBUTE = [
-  "Hit a miss on a new API or stack",
-  "Claude generates the crystal to spec",
-  "Tests pass → auto-PR, versioned",
-  "Merged → composable for everyone",
+  "Un miss sur une nouvelle API ou stack",
+  "Claude génère le cristal aux standards",
+  "Tests verts → PR auto, versionnée",
+  "Mergé → composable pour tous",
 ];
 
 export default function Registry() {
   return (
     <section id="registry" className="mx-auto max-w-6xl px-6 py-20">
       <div className="max-w-2xl">
-        <p className="eyebrow">The registry</p>
+        <p className="eyebrow">Le registre</p>
         <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-          A library of crystals that compounds.
+          Une bibliothèque de cristaux qui se cumule.
         </h2>
         <p className="mt-4 text-lg text-ink-muted">
-          API crystals and stack adapters, each verified and pinned to a version.
-          They recombine into any integration — and every reuse makes the next
-          one cheaper for everyone.
+          Cristaux d&apos;API et adaptateurs de stack, chacun vérifié et épinglé
+          à une version. Ils se recombinent en n&apos;importe quelle intégration
+          — et chaque réutilisation rend la suivante moins chère pour tous.
         </p>
       </div>
 
       <div className="mt-12 grid gap-4 lg:grid-cols-5">
-        {/* registry browser */}
+        {/* navigateur du registre */}
         <div className="node node-ticks overflow-hidden lg:col-span-3">
           <div className="flex items-center justify-between border-b border-line px-5 py-3">
             <span className="mono text-[11px] tracking-widest text-ink-muted">
               CRYSTAL_REGISTRY
             </span>
-            <span className="mono text-[11px] text-accent">1,240 crystals</span>
+            <span className="mono text-[11px] text-accent">1 240 cristaux</span>
           </div>
           <ul>
             {CRYSTALS.map((c, i) => (
@@ -61,13 +61,13 @@ export default function Registry() {
           </ul>
         </div>
 
-        {/* contribute */}
+        {/* contribuer */}
         <div className="node node-ticks flex flex-col p-6 lg:col-span-2">
           <p className="mono text-[11px] tracking-widest text-accent">
-            CONTRIBUTE
+            CONTRIBUER
           </p>
           <h3 className="mt-3 text-lg font-semibold">
-            Misses turn into crystals.
+            Les miss deviennent des cristaux.
           </h3>
           <ol className="mt-4 flex-1 space-y-3">
             {CONTRIBUTE.map((step, i) => (
@@ -78,7 +78,7 @@ export default function Registry() {
             ))}
           </ol>
           <a href="#cta" className="btn btn-ghost mt-6 justify-center">
-            Browse the registry
+            Parcourir le registre
           </a>
         </div>
       </div>
