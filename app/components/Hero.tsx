@@ -14,11 +14,11 @@ export default function Hero() {
         </h1>
 
         <p className="fade-up delay-2 mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-ink-muted">
-          Crystal is a plugin that gives Claude a{" "}
-          <span className="text-ink">registry of crystallized integration plans</span>
-          . Before it burns ~200k tokens planning, Claude finds a generic plan
-          someone already made — and adapts it to your{" "}
-          <span className="text-ink">exact stack and codebase</span>.
+          Crystal is a plugin with a registry of{" "}
+          <span className="text-ink">composable, verified crystals</span> — API
+          knowledge × stack adapters. Instead of re-planning, Claude composes
+          them into a plan tailored to your{" "}
+          <span className="text-ink">exact repo</span>, for ~0 tokens.
         </p>
 
         <div className="fade-up delay-3 mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">

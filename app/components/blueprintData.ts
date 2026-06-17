@@ -1,27 +1,35 @@
-/** Shared content for the crystallization flow (desktop SVG + mobile fallback). */
+/** Shared content for the composition flow (desktop SVG + mobile fallback). */
 
 export const REQUEST = {
   provider: "Soundcharts",
-  detail: "×3 endpoints · Django DRF",
+  detail: "×3 endpoints · DRF",
 };
 
-export const GENERIC_PLAN = {
-  version: "API v2.3",
-  note: "reusable",
+export const API_CRYSTAL = {
+  name: "soundcharts@2.3",
+  detail: "auth · pagination · gotchas",
 };
 
-export type RegistryEntry = {
+export const STACK_ADAPTER = {
+  name: "django-drf",
+  detail: "idioms · conventions · tests",
+};
+
+export type CrystalEntry = {
   key: string;
-  active?: boolean;
+  kind: "api" | "adapter";
+  hits: string;
 };
 
-export const REGISTRY_SAMPLES: RegistryEntry[] = [
-  { key: "soundcharts@2.3 × drf", active: true },
-  { key: "stripe@v1 × fastapi" },
-  { key: "openai@v1 × nextjs" },
+export const CRYSTAL_SAMPLES: CrystalEntry[] = [
+  { key: "stripe@v1", kind: "api", hits: "3.1k" },
+  { key: "django-drf", kind: "adapter", hits: "4.4k" },
+  { key: "soundcharts@2.3", kind: "api", hits: "1.2k" },
+  { key: "nextjs-app-router", kind: "adapter", hits: "5.6k" },
+  { key: "openai@v1", kind: "api", hits: "6.0k" },
 ];
 
-export const REGISTRY_COUNT = "1,240 plans";
+export const CRYSTAL_COUNT = "1,240 crystals";
 
 export const FLYWHEEL_NOTE =
-  "every crystallized plan makes the next search a hit";
+  "verified · versioned · hardens with use — the registry compounds";

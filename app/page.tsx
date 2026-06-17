@@ -5,6 +5,7 @@ import Economics from "./components/Economics";
 import HowItWorks from "./components/HowItWorks";
 import Protocol from "./components/Protocol";
 import Features from "./components/Features";
+import WhyNot from "./components/WhyNot";
 import Registry from "./components/Registry";
 import WhoItsFor from "./components/WhoItsFor";
 import CTA from "./components/CTA";
@@ -25,6 +26,8 @@ export default function Home() {
         <Protocol />
         <hr className="divider-dashed mx-auto max-w-6xl" />
         <Features />
+        <hr className="divider-dashed mx-auto max-w-6xl" />
+        <WhyNot />
         <hr className="divider-dashed mx-auto max-w-6xl" />
         <Registry />
         <hr className="divider-dashed mx-auto max-w-6xl" />

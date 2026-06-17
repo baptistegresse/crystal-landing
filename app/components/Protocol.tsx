@@ -7,20 +7,20 @@ const PIECES = [
   {
     tag: "THE MCP",
     title: "Talks to the registry",
-    body: "The Crystal MCP server exposes three calls: search a plan, fetch it, submit a new one. That's the whole surface.",
+    body: "The Crystal MCP server exposes three calls: search crystals, fetch them, submit new ones. That's the whole surface.",
   },
   {
-    tag: "THE PLAN BASE",
-    title: "Open, versioned plans",
-    body: "A public GitHub registry of generic integration plans, each pinned to an API version. Grows by PR.",
+    tag: "THE CRYSTALS",
+    title: "Composable, verified atoms",
+    body: "Not monolithic plans — API crystals and stack adapters that recombine. Each carries tests and an API version, on open GitHub.",
   },
 ];
 
 const VERBS = [
-  { verb: "SEARCH", body: "match API@version × stack" },
+  { verb: "SEARCH", body: "match API × stack atoms" },
+  { verb: "COMPOSE", body: "API crystal × stack adapter" },
   { verb: "ADAPT", body: "shape it to your repo" },
-  { verb: "GENERATE", body: "build to standards on a miss" },
-  { verb: "CONTRIBUTE", body: "PR the generic plan back" },
+  { verb: "CONTRIBUTE", body: "PR new crystals back" },
 ];
 
 export default function Protocol() {
@@ -34,8 +34,8 @@ export default function Protocol() {
         <p className="mt-4 text-lg text-ink-muted">
           Crystal is a Claude&nbsp;Code plugin — a skill plus an MCP server — that
           implements the{" "}
-          <span className="text-ink">Crystallization Protocol</span>: a simple
-          contract for finding, adapting, and sharing integration plans.
+          <span className="text-ink">Crystallization Protocol</span>: a contract
+          for finding, composing, and sharing reusable integration crystals.
         </p>
       </div>
 

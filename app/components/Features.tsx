@@ -1,23 +1,23 @@
 const FEATURES = [
   {
-    title: "Adapts, doesn't dump",
-    body: "Plans are generic on purpose, then tailored to your real stack and codebase. The right altitude — reusable, but never generic mush.",
+    title: "Composable, not monolithic",
+    body: "API crystals × stack adapters recombine into any integration. One crystal serves dozens of plans — reuse compounds combinatorially.",
   },
   {
-    title: "Zero-token hits",
-    body: "When a plan exists, Claude reuses and adapts it instead of re-deriving from scratch. Planning cost drops to nearly nothing.",
+    title: "Verified & living",
+    body: "Each crystal ships with tests and an API version. CI re-validates against the live API, so a stale crystal gets flagged — not trusted blindly.",
   },
   {
-    title: "Pinned to API versions",
-    body: "Every plan is tied to the API version it was built against — so a hit is one you can trust, not a stale guess.",
+    title: "Hardens with use",
+    body: "Every reuse and fix flows back. Crystals get more reliable the more they're used — the asset strengthens instead of being consumed.",
   },
   {
-    title: "Standards-normalized",
-    body: "Generated plans follow a shared format, so they're actually reusable by the next person — not one dev's scratch notes.",
+    title: "Adapts to your repo",
+    body: "Generic crystals get shaped to your actual codebase and conventions — the right altitude, never generic mush.",
   },
   {
     title: "Open-source registry",
-    body: "The plan base lives on GitHub. Anyone reads it; new plans land via PR. A public good that compounds with use.",
+    body: "Crystals live on GitHub, versioned, contributed by PR. A public good that compounds with every integration.",
   },
   {
     title: "No new workflow",

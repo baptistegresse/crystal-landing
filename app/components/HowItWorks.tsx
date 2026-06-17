@@ -8,19 +8,19 @@ const STEPS = [
   {
     n: "02",
     title: "Crystal searches the registry",
-    body: "Over MCP, the skill looks up a crystallized plan keyed by API@version × stack — before spending a single planning token.",
+    body: "Over MCP, the skill looks up the building blocks: an API crystal (the API's real shape) and a stack adapter (your framework's idioms).",
     tag: "SEARCH",
   },
   {
     n: "03",
-    title: "Adapt the plan to your exact context",
-    body: "On a hit, it pulls the generic plan and tailors it to your real stack and existing codebase — a ready pre-plan, for ~0 tokens.",
-    tag: "ADAPT",
+    title: "Compose, then adapt to your repo",
+    body: "It composes API crystal × stack adapter with your intent and your actual codebase — a ready pre-plan, for ~0 tokens.",
+    tag: "COMPOSE",
   },
   {
     n: "04",
     title: "Miss? Generate, then crystallize",
-    body: "No plan yet? Claude generates one to Crystal's standards, generalizes it, and offers to PR it back — pinned to the API version.",
+    body: "Missing a crystal? Claude generates it to spec, and offers to PR it back — verified and pinned to the API version.",
     tag: "CRYSTALLIZE",
   },
 ];
